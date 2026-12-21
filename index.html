@@ -3,25 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ex Nihil LLC — AI, Cybersecurity, Drones &amp; 3D Printing</title>
-  <meta name="description" content="Ex Nihil LLC provides small-business AI, cybersecurity, and IT services, commercial drone photography and inspection, custom 3D-printed products, and a small line of print-on-demand branded apparel.">
+  <title>Ex Nihil — Creatio ex nihilo.</title>
+  <meta name="description" content="Ex Nihil is an independent build lab — private AI, drones, 3D printing, and physical goods made from scratch. Less talk, more signal.">
   <meta name="theme-color" content="#0A0C0F">
   <link rel="canonical" href="https://exnihil.ai/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Ex Nihil LLC">
-  <meta property="og:title" content="Ex Nihil LLC — Practical technology, hardware, and field operations.">
-  <meta property="og:description" content="Small-business AI, cybersecurity, and IT services, commercial drone photography and inspection, custom 3D-printed products, and a small line of print-on-demand branded apparel.">
+  <meta property="og:site_name" content="Ex Nihil">
+  <meta property="og:title" content="Ex Nihil — Creatio ex nihilo.">
+  <meta property="og:description" content="Ex Nihil is an independent build lab — private AI, drones, 3D printing, and physical goods made from scratch. Less talk, more signal.">
   <meta property="og:url" content="https://exnihil.ai/">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@ExNihilHQ">
-  <meta name="twitter:title" content="Ex Nihil LLC — Practical technology, hardware, and field operations.">
-  <meta name="twitter:description" content="Small-business AI, cybersecurity, and IT services, commercial drone photography and inspection, custom 3D-printed products, and a small line of print-on-demand branded apparel.">
+  <meta name="twitter:title" content="Ex Nihil — Creatio ex nihilo.">
+  <meta name="twitter:description" content="Ex Nihil is an independent build lab — private AI, drones, 3D printing, and physical goods made from scratch. Less talk, more signal.">
 
   <style>
     :root {
@@ -56,7 +56,7 @@
     .top { border-bottom: 1px solid var(--line); }
     .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
-    .brand .mark { display: block; flex: none; }
+    .brand .mark { display: block; flex: none; border-radius: 50%; }
     .wordmark { font-family: var(--mono); font-size: 15px; font-weight: 600; letter-spacing: 0.22em; color: var(--text); }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -79,9 +79,10 @@
     }
     h1 {
       margin: 0 0 24px; max-width: 18ch;
-      font-size: clamp(34px, 5.2vw, 56px); line-height: 1.08; letter-spacing: -0.02em; font-weight: 600;
+      font-size: clamp(36px, 5.2vw, 56px); line-height: 1.08; letter-spacing: -0.02em; font-weight: 600;
     }
-    .lead { margin: 0 0 36px; max-width: 62ch; font-size: clamp(17px, 1.6vw, 19px); color: var(--muted); }
+    .lead { margin: 0 0 16px; max-width: 58ch; font-size: clamp(17px, 1.6vw, 19px); color: var(--muted); }
+    .signal { margin: 0 0 36px; font-size: clamp(16px, 1.4vw, 17.5px); color: var(--text); letter-spacing: 0.01em; }
     .cta { display: flex; flex-wrap: wrap; gap: 12px; }
     .cta .btn { min-height: 46px; padding: 0 20px; font-size: 15px; }
     .ext { font-size: 13px; color: var(--muted); }
@@ -134,7 +135,7 @@
       .hero { padding-top: 56px; padding-bottom: 48px; }
       .eyebrow { margin-bottom: 16px; font-size: 11px; }
       h1 { max-width: none; }
-      .lead { margin-bottom: 28px; }
+      .signal { margin-bottom: 28px; }
       .cta { flex-direction: column; align-items: stretch; }
       .cta .btn { width: 100%; }
       .grid { grid-template-columns: 1fr; gap: 12px; }
@@ -152,28 +153,41 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="/" aria-label="Ex Nihil LLC home">
-        <svg class="mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
-        <circle cx="32" cy="32" r="30" fill="#11151B" stroke="#C8B273" stroke-width="2"/>
-        <g fill="none" stroke="#E6E9EE" stroke-width="3.4" stroke-linecap="square">
-          <path d="M27 20H14V44H27"/>
-          <path d="M14 32H25"/>
-          <path d="M34 44V20L50 44V20"/>
-        </g>
-      </svg>
+      <a class="brand" href="/" aria-label="Ex Nihil home">
+        <svg class="mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-eclipse-gold" x1="0.1" y1="0.9" x2="0.9" y2="0.1">
+              <stop offset="0" stop-color="#6F5B31"/>
+              <stop offset="0.45" stop-color="#C8B273"/>
+              <stop offset="0.82" stop-color="#F0DC9E"/>
+              <stop offset="1" stop-color="#FFF5D6"/>
+            </linearGradient>
+            <radialGradient id="nav-spark-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#FFFDF5" stop-opacity="1"/>
+              <stop offset="0.35" stop-color="#F3DD9E" stop-opacity="0.75"/>
+              <stop offset="1" stop-color="#C8B273" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="32" cy="32" r="32" fill="#07090C"/>
+          <circle cx="32" cy="32" r="22.5" fill="url(#nav-eclipse-gold)"/>
+          <circle cx="30.6" cy="33.4" r="21.8" fill="#07090C"/>
+          <circle cx="49.5" cy="18.2" r="7.5" fill="url(#nav-spark-glow)"/>
+          <circle cx="49.5" cy="18.2" r="1.5" fill="#FFFDF5"/>
+        </svg>
         <span class="wordmark">EX NIHIL</span>
       </a>
-      <a class="btn" href="mailto:matt@exnihil.ai">matt@exnihil.ai</a>
+      <a class="btn" href="mailto:vox@exnihil.ai">vox@exnihil.ai</a>
     </div>
   </header>
 
   <main>
     <section class="hero wrap" aria-labelledby="headline">
-      <p class="eyebrow">Ex Nihil LLC · Virginia, USA</p>
-      <h1 id="headline">Practical technology, hardware, and field operations.</h1>
-      <p class="lead">Ex Nihil LLC provides small-business AI, cybersecurity, and IT services, commercial drone photography and inspection, custom 3D-printed products, and a small line of print-on-demand branded apparel.</p>
+      <p class="eyebrow">Ex Nihil</p>
+      <h1 id="headline">Creatio ex nihilo.</h1>
+      <p class="lead">Ex Nihil is an independent build lab — private AI, drones, 3D printing, and physical goods made from scratch.</p>
+      <p class="signal">Less talk, more signal.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="mailto:matt@exnihil.ai">Contact — matt@exnihil.ai</a>
+        <a class="btn btn-primary" href="mailto:vox@exnihil.ai">Contact — vox@exnihil.ai</a>
         <a class="btn" href="https://x.com/ExNihilHQ" target="_blank" rel="noopener">@ExNihilHQ <span class="ext" aria-hidden="true">↗</span></a>
       </div>
     </section>
@@ -188,15 +202,15 @@
             <span class="num">01</span>
             <span class="status is-active">Active</span>
           </div>
-          <h3>AI, Cybersecurity &amp; IT</h3>
-          <p>Local AI systems, small-business security hardening, backups, and practical IT support.</p>
+          <h3>Private AI, Cybersecurity &amp; IT</h3>
+          <p>Private AI systems, security hardening, backups, and practical IT support.</p>
         </li>
         <li class="card">
           <div class="card-top">
             <span class="num">02</span>
             <span class="status">Launching Soon</span>
           </div>
-          <h3>Commercial Drone Services</h3>
+          <h3>Drone Operations</h3>
           <p>Aerial photography, mapping, and property inspections.</p>
         </li>
         <li class="card">
@@ -204,7 +218,7 @@
             <span class="num">03</span>
             <span class="status">Launching Soon</span>
           </div>
-          <h3>Ex Forma 3D Printing &amp; Parts</h3>
+          <h3>Ex Forma 3D Printing &amp; Hardware</h3>
           <p>Functional hardware, drone mounts, lab organizers, and small-batch fabrication.</p>
         </li>
         <li class="card">
@@ -213,7 +227,7 @@
             <span class="status">Drop 1 Soon</span>
           </div>
           <h3>Ex Textura Apparel</h3>
-          <p>Original print-on-demand graphic apparel.</p>
+          <p>Original graphic apparel.</p>
         </li>
       </ol>
     </section>
@@ -221,9 +235,8 @@
 
   <footer>
     <div class="wrap foot">
-      <span>© 2026 Ex Nihil LLC</span><span class="sep" aria-hidden="true">·</span>
-      <span>Wyoming LLC operating in Virginia</span><span class="sep" aria-hidden="true">·</span>
-      <a href="mailto:matt@exnihil.ai">matt@exnihil.ai</a><span class="sep" aria-hidden="true">·</span>
+      <span>© 2026 Ex Nihil</span><span class="sep" aria-hidden="true">·</span>
+      <a href="mailto:vox@exnihil.ai">vox@exnihil.ai</a><span class="sep" aria-hidden="true">·</span>
       <a href="https://x.com/ExNihilHQ" target="_blank" rel="noopener">@ExNihilHQ</a>
     </div>
   </footer>
